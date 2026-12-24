@@ -1,0 +1,38 @@
+# Sensitive files and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+client.keys
+authd.pass
+wazuh-passwords.txt
+*passwords*.txt
+
+# Wazuh installation files and backups
+wazuh-install-files.tar
+wazuh-install-files.tar.gz
+*.conf.backup
+*.conf.phase4-backup
+*.log
+raw-logs/
+private/
+unredacted/
+
+# Virtual machine files
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+*.sav
+*.ova
+*.ovf
+*.iso
+
+# Other unnecessary files
+*.zip
+Thumbs.db
+.DS_Store
