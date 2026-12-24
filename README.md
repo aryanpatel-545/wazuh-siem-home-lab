@@ -4,7 +4,7 @@
 
 A hands-on security monitoring lab built with Wazuh on an Ubuntu virtual machine and a Windows 11 Pro endpoint. The project validates end-to-end log collection, real-time file integrity monitoring (FIM), authentication failure detection, and evidence-based alert triage in an authorized personal lab.
 
-[Technical report (PDF)](docs/technical-report.pdf) · [Evidence index](screenshots/README.md) · [Reproduction notes](docs/reproduction.md) · [Alert triage summary](docs/registry-triage-summary.csv)
+[Technical report (PDF)](docs/Wazuh-SIEM-Technical-Report.pdf) · [Evidence index](screenshots/README.md) · [Reproduction notes](docs/reproduction.md) · [Alert triage summary](docs/registry-triage-summary.csv)
 
 ## Results at a glance
 
@@ -43,7 +43,7 @@ Addresses and personal device identifiers have been anonymized. The lab is a sin
 | 3 | Verified connectivity, installed matching Windows agent and confirmed enrollment | [Connectivity](screenshots/phase-3-endpoint-monitoring/11-agent-network-connectivity.png) · [Initial active agent](screenshots/phase-3-endpoint-monitoring/14-wazuh-active-endpoint.png) |
 | 4 | Backed up configuration, added real-time FIM path, tested create/modify/delete and reviewed hashes | [Configuration](screenshots/phase-4-file-integrity-monitoring/17-fim-realtime-configuration.png) · [Event timeline](screenshots/phase-4-file-integrity-monitoring/25-fim-complete-event-timeline.png) |
 | 5 | Verified auditing, generated controlled failed logons, investigated alerts and removed temporary account | [Event log evidence](screenshots/phase-5-authentication-monitoring/32-Windows-Failed-Authentication-Verification.png) · [Wazuh detections](screenshots/phase-5-authentication-monitoring/33-Wazuh-Failed-Authentication-Detection.png) |
-| 6 | Rechecked lab health and historical detections, triaged new registry alerts, sanitized and organized project documentation | [Technical report](docs/technical-report.pdf) |
+| 6 | Rechecked lab health and historical detections, triaged new registry alerts, sanitized and organized project documentation | [Technical report](docs/Wazuh-SIEM-Technical-Report.pdf) |
 
 ## Detection case 1 — File integrity monitoring
 
@@ -95,7 +95,7 @@ I compared the observed service names and shared suffix with Microsoft's documen
 
 ## Repository contents
 
-- [docs/technical-report.pdf](docs/technical-report.pdf) — full implementation, tests, results and limitations
+- [docs/Wazuh-SIEM-Technical-Report.pdf](docs/Wazuh-SIEM-Technical-Report.pdf) — full implementation, tests, results and limitations
 - [docs/reproduction.md](docs/reproduction.md) — version-specific workflow and read-only dashboard queries
 - [docs/lab-architecture.png](docs/lab-architecture.png) — architecture diagram
 - [docs/registry-triage-summary.csv](docs/registry-triage-summary.csv) — aggregated, anonymized alert triage evidence
